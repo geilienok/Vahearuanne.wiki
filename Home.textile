@@ -1,0 +1,41 @@
+VAHEARUANNE
+
+Esimene iteratsioon on välja kirjutatud user storydena:
+•	Adminina on mul võimalus lisada/muuta/kustutada kasutajaid, mis salvestuvad andmebaasi.
+a.	Andmebaasi loomine - Karl-Ivar Pajula, 21.02, 1
+b.	Kasutaja mudeli loomine - Karl-Ivar Pajula, 21.02, 1
+c.	Luua Create,Edit, Delete,Details ja Index views - Karl-Ivar Pajula, 21.02, 3
+d.	Luua StudentController - Karl-Ivar Pajula, 21.02, 2
+e.	Ühendada view ja StudentController - Karl-Ivar Pajula, 21.02, 3
+f.	Luua alammenüü ja siduda StudentControlleriga - Merilyn Anton, 22.02, 2	
+•	Adminina on võimalus mul defineerida tegevused ning vastavad punktid
+g.	Andmebaasi loomine, mis on seotud Studentiga - Karl-Ivar Pajula 22.02, 2
+h.	Lisada alammenüüsse Activities - Merilyn Anton, 28.02, 1
+i.	Luua Activities view - Merilyn Anton, 28.02, 2
+j.	Ühendada view ja ActivitesController - Karl-Ivar Pajula, 01.03, 3
+•	Adminina on võimalus mul siduda liikmega tegevusi ning muuta tegevuste arvu.
+k.	Siduda omavahel Activities ja Student - Karl-Ivar Pajula, 04.03, 2
+l.	Luua Activites alammenüüsse tabel, kus on defineeritud tegevused ning nende arv - Merilyn Anton 07.03, 3
+m.	Luua ActivitiesController, mis ühendada StudentControlleriga - Karl-Ivar Pajula, 05.03, 2
+Mahuhinnangu andsime viie punkti skaalal. 
+Geili on korraldanud koosolekuid ja pannud paika plaani millal ning mida keegi tegema peab. Lisaks sellele koostas vahearuande(wiki) ning tegeleb trelloga. 
+
+Raport iga liikme tehtud tööde kohta alates aine algusest
+Kohe peale esimest praktikumi saime oma grupiga kokku, kus jaotasime rollid ning valisime teema. Rollid said jaotatud, et Ivar on hetkel back-end, Merilyn on front-end ning Geili on analüütik. Antud hetkeks on Ivar suutnud luua esimese local baasi ja backendi.  Rakenduses saab lisada/kustudada ning vaadata Studenteid(firstName, LastName, e-mail, birthdate, phone number). Samuti on Ivar loonud Activities andmebaasi.  Merilyn arendas edasi front-endi, lisades alammenüü, mis viitab läbi Controlleri lehele, kust saab muuta Studenteid ning lisas ka lehele BEST’i logo. Lisaks tegeleb pealehe visuaalse disainiga. Geili on korraldanud kaks kokkusaamist ning tegelenud vahearuandega. Mõlemad kokkusaamised on toimunud esmaspäeval. Samuti Geili hoiab gruppi kursis lähenevatest kuupäevadest ning pannud paika esialgse plaani, mida keegi tegema peab. 
+
+Lühike ülevaade projekti seisust ja tekkinud probleemidest, sh kas on valdkondi, kus vajate abi
+Oleme ajakavas, esimene UserCase on valmis ning tegeleme teise UserCasega.  Iga liige on oma asjad ära teinud määratud ajaks ning selle tempoga suudame 1. interatsiooni punktid valmis saada õigeks ajaks. 
+Projekti täpsemast seisust andsin eelnevas punktis ülevaate. 
+Viis lean põhimõtet
+•	Arvestame ning aitame üksteist
+•	Kasutame kõiki oma oskusi ja teadmisi, et saavutada parim tulemus
+•	Rõhume kvaliteedile, mitte kiirusele
+•	Planeerime oma käike ette
+•	Õpime nii iseseivalt kui ka töökäigus ning teeme endale asjad selgeks
+
+
+
+
+
+
+
