@@ -13,3 +13,9 @@ START
 •	Oleme algse versiooni kasutajaliidese paika saanud, kui peaksime nüüd rõhku pöörama rohkem disainile
 
 Ei oskanud midagi Stopi ja Lessi all välja tuua. Jäime 1. Interatsiooniga väga rahule ning saime kõik tehtud, mis plaanitud oli. Loodame, et meie meeskonnatöö ning suhtlus jätkub sama hästi. 
+
+2. Iteratsiooni plaan
+* Eraldi vaade kasutajale, kel puudub muutmisõigus, aga näeb kõike
+* Implementeerida vastav sisse logimine ja veasõnumid
+* Panna rõhku visuaalsele poolele
+
