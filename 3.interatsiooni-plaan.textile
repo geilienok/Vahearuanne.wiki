@@ -1,7 +1,7 @@
 Kolmas interatsioon
 •	Tegevustele erinevad grupid/valdkonnad
-•	Tegevust sisestatades Admini poolt kasvab kasutaja punktide arv (tehtud teises inter.)
-•	Teatud punkti summani jõudes tuleb teade
+•	Tegevust sisestatades Admini poolt kasvab kasutaja punktide arv TEHTUD
+•	Kui tudeng jõuab 500 punktini tuleb teade adminnile
 •	Testid
 
 
