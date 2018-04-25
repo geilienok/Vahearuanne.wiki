@@ -14,7 +14,6 @@ Kolmas interatsioon
 
 Nice to have
 •	Igal grupil erinev sisse logimine
-•	Iga kuu lõpus tuleb kasutjatele sõnumiga uus parool ja kasutaja
 
 
 
