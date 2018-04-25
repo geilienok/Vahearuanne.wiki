@@ -5,11 +5,11 @@ Kolmas interatsioon
 •	Testid
 
 
-    o	DateGreated ja kommentaar StudentsActivities alla (võib olla ka ainult details all) 
-    o	ScoreBoard search bar 
-    o	ScoreBoard Details, kus näeb, millal ja mille eest on punkte pandud 
-    o	StudentsActivities alla StudentsActivities 
-    o	MembersActivities Search
+* DateGreated ja kommentaar StudentsActivities alla (võib olla ka ainult details all) 
+* ScoreBoard search bar 
+* ScoreBoard Details, kus näeb, millal ja mille eest on punkte pandud 
+* StudentsActivities alla StudentsActivities 
+* MembersActivities Search
 
 
 Nice to have
