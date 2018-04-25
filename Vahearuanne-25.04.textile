@@ -1,0 +1,8 @@
+Teine Interatsioon
+* Eraldi vaade kasutajale, kel puudub muutmisõigus, aga näeb kõike
+* Eraldi vaade Adminile, kes saab lisada/muuta/kustutada Activities ja Studenteid
+* Implementeerida vastav sisse logimine ja veasõnumid
+* Panna rõhku visuaalsele poolele
+
+Teise interatsiooni lõpuks saime valmis kõik, mis meil plaanitud oli. Tegime kaks kasutajat, üks admini (muuta/kustutada/lisada) ning teine kasutaja, kes saab vaadata ainult scoreboardi (puudub muutmisõigus). Implementeerisime sisselogimise koos veasõnumitega. Lisasime oma rakenduse pealehele logo ning search välja Studentile. Lisaks sellele jõudsime ära teha kolmanda interatsiooni punkti, milleks oli kasutaja punktide arvu kasvamine, mida sisestab Admin. Teises interatsioonis jäi meil vajaka testidest. Jõudsime uurida ning selgeks teha, kuidas testimine toimub ning mõned üksikud testid ka valmis kirjutada. Kuid kolmandas interatsioonis paneme rohkem rõhku testimisele. 
+Interatsiooni alguses jaotasime ülesanded üksteise vahel ära ning kõik teadsid, mis nende ülesanded selles interatsioonis on. Kahel korral saime ka grupiga koos kokku ning arendasime projekti üheskoos. 
