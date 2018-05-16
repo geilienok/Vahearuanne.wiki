@@ -1,2 +1,1 @@
 ![Chart](https://www.upload.ee/image/8288434/30122495_2021515037862702_2136124746_o.jpg)
-![]([url=https://www.upload.ee/image/8445699/Untitled.png][img]https://www.upload.ee/thumb/8445699/Untitled.png[/img][/url])
